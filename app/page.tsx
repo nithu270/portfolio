@@ -124,9 +124,9 @@ export default function Portfolio() {
                 <CardContent>
                   <div className="space-y-4">
                     <div>
-                      <h4 className="font-semibold text-white mb-2">Learning AI & Machine Learning</h4>
+                      <h4 className="font-semibold text-white mb-2">Learning AI tools & backend development</h4>
                       <p className="text-gray-400 text-sm">
-                        Currently expanding my skillset into artificial intelligence and machine learning technologies.
+                        Currently expanding my skillset into artificial intelligence and backend technologies.
                       </p>
                     </div>
                     <div>
@@ -171,7 +171,7 @@ export default function Portfolio() {
                     <div className="flex flex-wrap gap-2">
                       <Badge className="bg-cyan-500/20 text-cyan-400 border-cyan-500/30">HTML/CSS</Badge>
                       <Badge className="bg-cyan-500/20 text-cyan-400 border-cyan-500/30">JavaScript</Badge>
-                      <Badge className="bg-cyan-500/20 text-cyan-400 border-cyan-500/30">React.js</Badge>
+                      <Badge className="bg-cyan-500/20 text-cyan-400 border-cyan-500/30">Node js</Badge>
                     </div>
                   </div>
                   <div>
@@ -188,7 +188,7 @@ export default function Portfolio() {
                     </h4>
                     <div className="flex flex-wrap gap-2">
                       <Badge variant="outline" className="border-yellow-500/50 text-yellow-400">
-                        AI & Machine Learning
+                        Backend development
                       </Badge>
                     </div>
                   </div>
